@@ -1,0 +1,83 @@
+{% extends 'base.html' %}
+{% block title %}หน้าแรก{% endblock %}
+
+{% block content %}
+
+<div class="hero">
+    <h2>ยินดีต้อนรับสู่เว็บไซต์รายวิชา ICT12367</h2>
+</div>
+
+<div class="container mt-4">
+
+    <!-- กล่องข้อความด้านบน -->
+    <div class="alert alert-primary">
+        ยินดีต้อนรับสู่รายวิชา ICT12367 การใช้กรอบงานสำหรับการพัฒนาเว็บแอปพลิเคชัน
+    </div>
+
+    <!-- การ์ดที่ 1 -->
+    <div class="card mb-3 shadow-sm border">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+                <img src="https://picsum.photos/400/250?random=1"
+                     class="img-fluid rounded-start"
+                     style="height:100%; object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">สินค้า</h5>
+                    <p class="card-text">
+                        ตัวอย่างรายละเอียดข้อมูลสินค้าเหมือนในสไลด์อาจารย์
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- การ์ดที่ 2 -->
+    <div class="card mb-3 shadow-sm border">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+                <img src="https://picsum.photos/400/250?random=2"
+                     class="img-fluid rounded-start"
+                     style="height:100%; object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">บริการ</h5>
+                    <p class="card-text">
+                        ตัวอย่างรายละเอียดข้อมูลบริการเหมือนในสไลด์อาจารย์
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- การ์ดที่ 3 -->
+    <div class="card mb-3 shadow-sm border">
+        <div class="row g-0 align-items-center">
+            <div class="col-md-4">
+                <img src="https://picsum.photos/400/250?random=3"
+                     class="img-fluid rounded-start"
+                     style="height:100%; object-fit:cover;">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h5 class="card-title">ท่องเที่ยว</h5>
+                    <p class="card-text">
+                        ตัวอย่างรายละเอียดข้อมูลท่องเที่ยวเหมือนในสไลด์อาจารย์
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- แผนที่ -->
+    <h5 class="mt-4">แสดงแผนที่ Google Map</h5>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875..."
+        width="100%" height="300" style="border:0;" loading="lazy">
+    </iframe>
+
+</div>
+
+{% endblock %}

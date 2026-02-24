@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+{% block title %}แบบฟอร์ม{% endblock %}
+
+{% block content %}
+
+<!-- Hero พร้อมรูปพื้นหลัง -->
+<style>
+.hero {
+    position: relative;
+    height: 400px;
+    background: url('https://images.pexels.com/photos/7991579/pexels-photo-7991579.jpeg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero h2 {
+    position: relative;
+    z-index: 1;
+    font-weight: bold;
+    font-size: 28px;
+    text-shadow: 2px 2px 5px black;
+}
+</style>
+
+<div class="hero">
+    <h2>ยินดีต้อนรับสู่เว็บไซต์รายวิชา ICT12367</h2>
+</div>
+
+<!-- ฟอร์ม -->
+<div class="container d-flex justify-content-center mt-5 mb-5">
+
+    <div class="card shadow" style="width: 450px;">
+        
+        <div class="card-header bg-primary text-white text-center fw-bold">
+            แบบฟอร์มบันทึกข้อมูลประชากร
+        </div>
+
+        <div class="card-body">
+            <form method="post">
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label class="form-label">ชื่อ-นามสกุล</label>
+                    <input type="text" class="form-control" placeholder="กรุณากรอกชื่อ-นามสกุล">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">อายุ</label>
+                    <input type="number" class="form-control" placeholder="กรอกข้อมูลอายุเป็นตัวเลข">
+                </div>
+
+                <div class="text-center">
+                    <button type="submit" class="btn btn-success">
+                        ลงทะเบียน
+                    </button>
+                    <button type="reset" class="btn btn-danger">
+                        ล้างข้อมูล
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
